@@ -82,7 +82,7 @@ namespace BuildLimitChanger {
                     var netherMin = Config.NetherMin;
                     new_range = CombineHex(Aligned(netherMax, true), Aligned(netherMin, false));
                     break;
-                case "The End":
+                case "TheEnd":
                     var endMax = Config.EndMax;
                     var endMin = Config.EndMin;
                     new_range = CombineHex(Aligned(endMax, true), Aligned(endMin, false));

@@ -1,0 +1,25 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildLimitChanger", "BuildLimitChanger\BuildLimitChanger.csproj", "{9ABEEC77-886C-4A0F-91AA-9B8329D80EF1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9ABEEC77-886C-4A0F-91AA-9B8329D80EF1}.Debug|x64.ActiveCfg = Debug|x64
+		{9ABEEC77-886C-4A0F-91AA-9B8329D80EF1}.Debug|x64.Build.0 = Debug|x64
+		{9ABEEC77-886C-4A0F-91AA-9B8329D80EF1}.Release|x64.ActiveCfg = Release|x64
+		{9ABEEC77-886C-4A0F-91AA-9B8329D80EF1}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		        SolutionGuid = {27204981-4B12-4426-B406-110710BCDC5E}
+		SolutionGuid = {C59A4A5D-BF09-45E1-943F-E42567FFED5E}
+	EndGlobalSection
+EndGlobal

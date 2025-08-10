@@ -1,0 +1,13 @@
+{
+  "uuid": "6c50389d-6a30-430f-8c1d-b982c3130a9c",
+  "plugin_name": "BuildLimitChanger",
+  "plugin_author": "Zeuroux",
+  "plugin_description": "My amazing plugin description that I forgot to change for some reason.",
+  "plugin_version": "1.0.0",
+  "game_version": "1.21.92",
+  "supported_game_version_ranges": [
+    "1.18.0-9.99.9"
+  ],
+  "runtime_version": 3,
+  "target_assembly": "BuildLimitChanger.dll"
+}
